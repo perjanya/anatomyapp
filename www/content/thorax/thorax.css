@@ -26,3 +26,14 @@
 @media print {
   .video-settings, .video-container { display: none; }
 }
+
+.reading-panel .answer-reveal {
+  margin: 1rem 0 2rem;
+  padding: .85rem 1rem;
+  border: 1px solid #e0e7ff;
+  border-radius: .75rem;
+  background: #f5f7ff;
+}
+.reading-panel .answer-reveal summary { cursor: pointer; font-weight: 600; color: #3730a3; }
+.reading-panel .answer-reveal summary:focus-visible { outline: 2px solid #4f46e5; outline-offset: 4px; }
+.reading-panel .answer-reveal[open] summary { margin-bottom: .75rem; }
