@@ -1,0 +1,28 @@
+.reading-panel article { line-height: 1.75; }
+.reading-panel figure { margin: 1.5rem 0; }
+.reading-panel figure img { display: block; margin-inline: auto; max-width: 100%; height: auto; background: white; }
+.reading-panel figcaption { margin-top: .6rem; font-size: .95rem; }
+.reading-panel h2, .reading-panel h3, .reading-panel h4 { scroll-margin-top: 1rem; }
+.reading-panel .applied-anatomy,
+.reading-panel .anatomy-note { margin: 1.5rem 0; padding: 1rem 1.25rem; background: #fff8df; border-left: 4px solid #b7791f; border-radius: .25rem; }
+.reading-panel .applied-anatomy > :first-child,
+.reading-panel .anatomy-note > :first-child { margin-top: 0; }
+.reading-panel .applied-anatomy > :last-child,
+.reading-panel .anatomy-note > :last-child { margin-bottom: 0; }
+.reading-panel .applied-heading { color: #744210; }
+.reading-panel .applied-anatomy .anatomy-note { padding: 0; border: 0; background: transparent; }
+.video-settings { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; margin: 1.25rem 0; }
+.video-settings label { font-weight: 600; }
+.video-settings select { font: inherit; padding: .5rem .75rem; border: 1px solid #94a3b8; border-radius: .4rem; background: white; color: #1e293b; }
+.reading-panel .video-container[hidden] { display: none; }
+.reading-table table { width: 100%; border-collapse: collapse; }
+.reading-table td { padding: .7rem; vertical-align: top; border: 1px solid #cbd5e1; }
+.reading-table td p { margin-block: .3rem; }
+.reading-table tr:first-child { background: #eef2ff; }
+@media (max-width: 600px) {
+  .reading-panel .applied-anatomy, .reading-panel .anatomy-note { padding: .8rem; }
+  .reading-table { font-size: .93rem; }
+}
+@media print {
+  .video-settings, .video-container { display: none; }
+}
