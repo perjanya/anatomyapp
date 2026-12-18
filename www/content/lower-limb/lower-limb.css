@@ -44,3 +44,7 @@
 .reading-table th { padding: .7rem; text-align: left; border: 1px solid #cbd5e1; }
 
 @media (max-width: 600px) { .reading-table table { min-width: 560px; } }
+.reading-panel .reading-table.wide table { min-width: 1100px; }
+.reading-panel .reading-table.wide td:first-child,
+.reading-panel .reading-table.wide th:first-child { min-width: 130px; }
+.reading-panel .reading-table td, .reading-panel .reading-table th { overflow-wrap: normal; word-break: normal; }
