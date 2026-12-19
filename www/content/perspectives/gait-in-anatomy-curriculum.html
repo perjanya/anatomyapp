@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>We Teach Every Structure / Fascia of the Lower Limb — So Why Is Gait Still Missing from the MBBS Curriculum? | Anatomy Perspectives</title>
+  <meta name="description" content="A critical look at why Gait and six other essential clinical concepts remain missing from the revised NMC CBME MBBS curriculum." />
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+      --accent: #0f766e;         /* Deep clinical teal — swap for your site's primary color */
+      --accent-soft: #f0fdfa;
+      --accent-border: #99f6e4;
+      --border: #e2e8f0;
+      --callout-bg: #f8fafc;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+      --radius: 12px;
+      --max-width: 820px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Bar / Breadcrumb */
+    .site-nav {
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      padding: 0.9rem 1.25rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .nav-brand {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--accent);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .nav-back {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+
+    .nav-back:hover {
+      color: var(--accent);
+    }
+
+    /* Article Container */
+    .article-shell {
+      max-width: var(--max-width);
+      margin: 2rem auto 4rem;
+      padding: 0 1.25rem;
+    }
+
+    .article-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      padding: 2.5rem 2.75rem;
+    }
+
+    @media (max-width: 640px) {
+      .article-card {
+        padding: 1.75rem 1.25rem;
+      }
+    }
+
+    /* Header */
+    .article-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 1rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .badge {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .meta-dot {
+      color: var(--text-subtle);
+      font-weight: 400;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      font-family: 'Merriweather', Georgia, serif;
+      font-size: clamp(1.75rem, 3.4vw, 2.3rem);
+      line-height: 1.3;
+      margin: 0 0 1rem;
+      color: #0f172a;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+      margin: 0 0 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* Typography */
+    h2 {
+      font-family: 'Merriweather', Georgia, serif;
+      font-size: 1.45rem;
+      line-height: 1.35;
+      color: #0f172a;
+      margin: 2.25rem 0 0.85rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 2px solid var(--accent-soft);
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 1.75rem 0 0.6rem;
+    }
+
+    p {
+      margin: 0 0 1.2rem;
+      font-size: 1.02rem;
+    }
+
+    ul {
+      margin: 0.5rem 0 1.4rem;
+      padding-left: 1.4rem;
+    }
+
+    li {
+      margin-bottom: 0.6rem;
+      font-size: 1rem;
+    }
+
+    li strong {
+      color: #0f172a;
+    }
+
+    /* Code inline tag */
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 0.15em 0.4em;
+      border-radius: 4px;
+    }
+
+    /* Callout / Proposed Competency Box */
+    .competency-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 1.25rem 1.4rem;
+      margin: 1.6rem 0;
+    }
+
+    .competency-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+      display: block;
+    }
+
+    .competency-box p {
+      margin: 0;
+      font-style: italic;
+      color: #0f172a;
+      font-size: 1rem;
+    }
+
+    /* Optional Figure Placeholder */
+    .figure-placeholder {
+      margin: 1.8rem 0;
+      border: 1px dashed var(--border);
+      border-radius: 8px;
+      background: var(--callout-bg);
+      padding: 1.25rem;
+      text-align: center;
+      color: var(--text-subtle);
+      font-size: 0.9rem;
+    }
+
+    .figure-placeholder figcaption {
+      margin-top: 0.5rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Responsive Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 1.5rem 0 1.8rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    thead {
+      background: #0f172a;
+      color: #ffffff;
+    }
+
+    th {
+      text-align: left;
+      padding: 0.85rem 1rem;
+      font-weight: 600;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    td {
+      padding: 0.9rem 1rem;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text-main);
+    }
+
+    tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    .col-num {
+      width: 44px;
+      font-weight: 700;
+      color: var(--accent);
+      text-align: center;
+    }
+
+    /* Key Takeaway / Common Thread */
+    .takeaway-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem 1.4rem;
+      margin-top: 1.8rem;
+    }
+
+    .takeaway-box h3 {
+      margin-top: 0;
+      font-size: 1rem;
+      color: var(--accent);
+    }
+
+    .takeaway-box p {
+      margin-bottom: 0;
+      font-size: 0.97rem;
+    }
+
+    /* Footer */
+    .article-footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.88rem;
+      color: var(--text-subtle);
+    }
+
+    .article-footer a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .article-footer a:hover {
+      text-decoration: underline;
+    }
+
+    .draft-banner {background:#fff5d6;color:#624600;text-align:center;padding:.55rem 1rem;font-size:.8rem;font-weight:700;letter-spacing:.04em;}
+    .site-nav {position:static;}
+    .gait-figure {margin:2rem 0;padding:1rem;border:1px solid var(--border);border-radius:10px;background:white;}
+    .gait-figure img {display:block;width:100%;height:auto;}
+    .gait-figure figcaption {font-size:.85rem;color:var(--text-muted);margin-top:.8rem;line-height:1.5;}
+    .table-wrap table {min-width:1000px;}
+    caption {text-align:left;padding:1rem;font-weight:600;background:var(--accent-soft);color:var(--accent);}
+    .table-hint {font-size:.85rem;color:var(--text-muted);margin-bottom:-.5rem;}
+    a:focus-visible,.table-wrap:focus-visible {outline:3px solid #0f766e;outline-offset:4px;}
+    .nav-inner,.article-card {min-width:0;}
+    h1 {overflow-wrap:break-word;}
+    @media(max-width:640px) {.article-shell {padding:0 .75rem;margin:1rem auto 2rem;} .article-card {padding:1.3rem 1rem;} .nav-inner {flex-wrap:wrap;} .gait-figure {padding:.3rem;} }
+  </style>
+</head>
+<body>
+
+
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a href="../../anatomy-perspectives.html" class="nav-brand">Anatomy Perspectives</a>
+      <a href="../../anatomy-perspectives.html" class="nav-back">&larr; All Perspectives</a>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="badge">CBME Curriculum</span>
+        <span class="badge">Lower Limb</span>
+        <span class="meta-dot">&bull; 5 min read &bull; December 2026</span>
+      </div>
+
+      <h1>We Teach Every Structure / Fascia of the Lower Limb — So Why Is <em>Gait</em> Still Missing from the MBBS Curriculum?</h1>
+      <p class="subtitle">
+        When the National Medical Commission (NMC) rolled out the Competency-Based Medical Education (CBME) framework, the promise was clear: break departmental silos, trim obsolete trivia, and train a clinically ready Indian Medical Graduate. So why does the textbook syllabus still look like a repackaged legacy table of contents?
+      </p>
+
+      <p>
+        Over the past decade of curricular reform—from the original MCI/NMC CBME rollout in 2019 to the updated 2024 CBME guidelines—medical educators in India have invested thousands of hours mapping competencies, rewriting logbooks, and drawing horizontal and vertical integration tables. Yet if you open <strong>UG Curriculum Volume I</strong> and flip through the 400-plus competencies of Anatomy, an uncomfortable pattern emerges: the exercise often felt less like a ground-up clinical redesign and more like a careful <strong>copy-paste</strong> of the legacy syllabus into a <code>K / KH / S</code> spreadsheet.
+      </p>
+
+      <p>
+        Nowhere is this blind spot more glaring than in the <strong>Lower Limb</strong>.
+      </p>
+
+      <h2>The Great Lower Limb Paradox</h2>
+      <p>
+        A first-year MBBS student can spend weeks memorizing the boundaries of the femoral triangle, every tributary of the great saphenous vein, the exact layer-by-layer contents of the sole of the foot, and the minute osteological impressions of the linea aspera. They are drilled on the <strong>static</strong> anatomy of the hip, knee, and ankle joints—capsules, ligaments, bursae, and isolated muscle actions tested on a supine cadaver.
+      </p>
+      <p>
+        Yet the moment you ask a second-year student or an intern to watch a patient walk across an OPD room and explain <em>which phase of the gait cycle is failing</em>, the room goes quiet.
+      </p>
+
+      <figure class="gait-figure">
+        <a href="images/gait-cycle.png" target="_blank" rel="noopener"><img src="images/gait-cycle.png" alt="Gait cycle showing stance and swing phases, from initial contact to the next initial contact of the same foot" width="1467" height="825" /></a>
+        <figcaption>Figure 1: Phases of the normal gait cycle. From the author's lower-limb notes. Select the image to view it at full size.</figcaption>
+      </figure>
+
+      <p>
+        <strong>Gait</strong> is not an esoteric subspecialty topic reserved for postgraduate orthopedics or physical medicine. It is the single most common integrated functional output of the entire lower limb—and the one biomechanical synthesis that connects:
+      </p>
+      <ul>
+        <li><strong>Anatomy:</strong> Hip abductors, ankle dorsiflexors, closed-chain vs. open-chain biomechanics, and the arches of the foot acting as both shock absorber and rigid lever.</li>
+        <li><strong>Physiology &amp; Neuroanatomy:</strong> Central pattern generators, cerebellar coordination, basal ganglia modulation, and dorsal column proprioception.</li>
+        <li><strong>Orthopedics &amp; Medicine:</strong> Identifying Trendelenburg, antalgic, high-steppage, circumduction, festinating, and scissoring gaits within 10 seconds of a patient entering the clinic.</li>
+      </ul>
+      <p>
+        By teaching the lower limb purely in pieces—muscle by muscle, nerve by nerve—without a dedicated competency on <strong>normal and abnormal gait</strong>, we hand students a box of watch gears and never show them how the watch keeps time.
+      </p>
+
+      <h2>What a Real CBME Competency Should Look Like</h2>
+      <p>
+        Adding Gait does not require adding 20 hours to an already crowded Phase I timetable. It requires <strong>one unified, vertically integrated competency</strong>:
+      </p>
+
+      <div class="competency-box">
+        <span class="competency-label">Proposed Competency</span>
+        <p>
+          Analyze the phases of the normal human gait cycle (stance and swing), correlate the key stabilizing muscles and nerves at each phase, and identify the anatomical basis of common pathological gaits (Trendelenburg, high-steppage, antalgic, circumduction).
+        </p>
+      </div>
+
+      <p>
+        A single two-hour interactive session—combining short video clips of patients walking, peer demonstration in the dissection hall, and a joint faculty presence from Anatomy, Physiology, and Orthopedics—delivers more lasting clinical value than reciting ten forgotten muscle attachments.
+      </p>
+
+      <h2>Beyond the Spreadsheet</h2>
+      <p>
+        True curriculum reform is not measured by how neatly traditional topics fit into competency codes. It is measured by whether a graduating doctor can look at a living, moving patient and see the anatomy underneath. Until we stop copying yesterday's syllabus into tomorrow's PDFs, the most essential clinical concepts will keep falling through the cracks between departments.
+      </p>
+
+      <h2>6 Other Essential Concepts Missing in Revised CBME</h2>
+      <p>
+        The omission of <strong>Gait</strong> is not an isolated oversight. Across the pre- and para-clinical-to-clinical bridge, the revised CBME syllabus preserves legacy dissection-hall priorities while leaving out several foundational concepts every practicing doctor relies on daily:
+      </p>
+
+      <p class="table-hint" id="table-help">On smaller screens, scroll the table sideways to read all columns.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Six curriculum concepts comparison" aria-describedby="table-help">
+        <table>
+          <caption>Six additional concepts proposed for stronger clinical integration</caption>
+          <thead>
+            <tr>
+              <th scope="col" style="width: 44px; text-align: center;">#</th>
+              <th scope="col">Missing / Under-Specified Concept</th>
+              <th scope="col">What the Current Curriculum Emphasizes</th>
+              <th scope="col">What Is Actually Missing (Clinical Gap)</th>
+              <th scope="col">Primary Clinical Relevance</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-num">1</td>
+              <td><strong>Point-of-Care Sonoanatomy (POCUS Basics)</strong></td>
+              <td>Static radiographs, occasional CT/MRI identification in late Phase I</td>
+              <td>Live dynamic ultrasound landmarks (identifying IJV vs. carotid artery, pleural sliding, basic hepatorenal recess / Morison's pouch)</td>
+              <td>Emergency Medicine, Anesthesia, ICU, Central Line placement, FAST scan</td>
+            </tr>
+            <tr>
+              <td class="col-num">2</td>
+              <td><strong>Dynamic Biomechanics &amp; Functional Ergonomics (Kinetic Chains)</strong></td>
+              <td>Isolated muscle origins, insertions, and single-joint lever classes</td>
+              <td>Closed-chain vs. open-chain mechanics, posture analysis, scapulohumeral rhythm, and functional spine loading</td>
+              <td>Orthopedics, Sports Medicine, PMR, General Practice (low back / shoulder pain)</td>
+            </tr>
+            <tr>
+              <td class="col-num">3</td>
+              <td><strong>Fascial Planes &amp; Surgical / Interventional Access Corridors</strong></td>
+              <td>Memorizing regional boundaries of triangles and spaces for viva exams</td>
+              <td>Clinical compartments as fluid/infection pathways and safe needle/trocar entry planes (laparoscopic port safety, interscalene / adductor canal blocks)</td>
+              <td>General Surgery, Anesthesia, Emergency Medicine</td>
+            </tr>
+            <tr>
+              <td class="col-num">4</td>
+              <td><strong>Normal Anatomical Variations (Clinical Frequency &amp; Pitfalls)</strong></td>
+              <td>Textbook &ldquo;ideal&rdquo; single-pattern branching of vessels and nerves</td>
+              <td>Systematic teaching of common clinically hazardous variants (aberrant right hepatic artery, persistent median artery, variant recurrent laryngeal nerve, bifid ureter)</td>
+              <td>Surgery, Radiology, Obstetrics &amp; Gynecology</td>
+            </tr>
+            <tr>
+              <td class="col-num">5</td>
+              <td><strong>Living / Surface Anatomy in Special Populations</strong></td>
+              <td>Standard adult male reference anatomy in supine position</td>
+              <td>Structural changes across lifespan and body habitus (pediatric airway proportions, geriatric vertebral collapse/kyphosis, pregnancy displacement of abdominal viscera, obesity landmark shifts)</td>
+              <td>Pediatrics, Geriatrics, OBG, Emergency Medicine</td>
+            </tr>
+            <tr>
+              <td class="col-num">6</td>
+              <td><strong>Pre-Habilitation &amp; Injury-Prevention Functional Anatomy</strong></td>
+              <td>Nerve injury deformities <em>after</em> trauma occurs (wrist drop, claw hand, foot drop)</td>
+              <td>Core stabilization, rotator cuff endurance ratios, and pelvic floor functional integration before pathology sets in</td>
+              <td>Preventive Medicine, Orthopedics, Obstetrics, Primary Care</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="takeaway-box">
+        <h3>The Common Thread</h3>
+        <p>
+          Every item on this list fails to appear prominently in the current CBME framework for the exact same reason: <strong>it lives at the seam between two departments.</strong> Anatomy considers Gait &ldquo;orthopedic,&rdquo; Orthopedics assumes the student already knows the biomechanics from first year, and Physiology stops at neuromuscular reflexes. Until NMC competency committees audit these <em>inter-departmental seams</em> rather than just updating existing subject lists, the copy-paste cycle will continue.
+        </p>
+      </div>
+
+      <footer class="article-footer">
+        <span>Published in <strong>Anatomy Perspectives</strong> &bull; Dr. Viveka S.</span>
+        <a href="../../anatomy-perspectives.html">&larr; Back to Articles</a>
+      </footer>
+    </article>
+  </main>
+
+</body>
+</html>
