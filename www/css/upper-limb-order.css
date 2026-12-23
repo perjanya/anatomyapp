@@ -10,6 +10,4 @@
 .anki-download { display: inline-block; background: #3730a3; color: white; padding: .85rem 1rem; border-radius: .6rem; font-weight: 600; text-decoration: none; }
 .anki-download:hover { background: #312e81; color: white; }
 
-.exam-frequency {display:none;margin-top:.35rem;font-size:.85rem;color:#475569;font-weight:400;}
-#topic-list[data-order="exam"] .exam-frequency {display:block;}
 @media(max-width:480px){body{padding:.6rem}.toc-container{padding:1.25rem .85rem}.toc-link{padding:.9rem}}
