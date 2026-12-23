@@ -1,0 +1,15 @@
+.contents-order { margin: 1rem 0 1.5rem; }
+.order-buttons { display: inline-flex; gap: .25rem; padding: .25rem; background: #eef2ff; border: 1px solid #c7d2fe; border-radius: .75rem; }
+.order-buttons button { font: inherit; font-weight: 600; padding: .5rem 1.2rem; border: 0; border-radius: .5rem; background: transparent; color: #3730a3; cursor: pointer; min-height: 44px; }
+.order-buttons button[aria-pressed="true"] { background: #3730a3; color: white; }
+.order-buttons button:focus-visible { outline: 3px solid #818cf8; outline-offset: 3px; }
+.contents-order #order-description { margin: .75rem 0 .3rem; }
+.contents-order .order-source { font-size: .9rem; color: #475569; margin: .3rem 0; }
+.reading-panel .unnumbered-links { list-style: none; padding-left: 0; }
+.contents-divider { border: 0; border-top: 2px solid #cbd5e1; margin: 1.8rem 0; }
+.anki-download { display: inline-block; background: #3730a3; color: white; padding: .85rem 1rem; border-radius: .6rem; font-weight: 600; text-decoration: none; }
+.anki-download:hover { background: #312e81; color: white; }
+
+.exam-frequency {display:none;margin-top:.35rem;font-size:.85rem;color:#475569;font-weight:400;}
+#topic-list[data-order="exam"] .exam-frequency {display:block;}
+@media(max-width:480px){body{padding:.6rem}.toc-container{padding:1.25rem .85rem}.toc-link{padding:.9rem}}
